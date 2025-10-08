@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700&display=swap" rel="stylesheet">
+
+  <title>Bernardo Pedroso de Oliveira | Portfólio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #000;
+      background-image:
+        repeating-linear-gradient(45deg, #00bfff22 0 2px, transparent 2px 80px),
+        repeating-linear-gradient(-45deg, #00bfff11 0 1px, transparent 1px 60px);
+      background-size: 100% 100%;
+      color: #e6e6e6;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+    }
+    
+    h1 {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #00d4ff;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+    .titulo-principal {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 3rem;
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+}
+    
+    header p {
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: rgba(17, 17, 17, 0.85);
+      border-radius: 12px;
+      border: 1px solid #111;
+      box-shadow: 0 0 10px #00bfff22;
+    }
+    h2 {
+      color: #00bfff;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #222;
+      padding-bottom: 0.5rem;
+      text-shadow: 0 0 8px #00bfff55;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #111;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #00bfff55;
+    }
+    .card h3 {
+      color: #00bfff;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 6px #00bfff44;
+    }
+    .contact {
+      text-align: center;
+      margin-top: 3rem;
+    }
+    .contact a {
+      color: #00bfff;
+      text-decoration: none;
+      margin: 0 0.5rem;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+    .contact a:hover {
+      color: #66d9ff;
+      text-shadow: 0 0 10px #00bfff;
+    }
+    footer {
+      text-align: center;
+      color: #555;
+      padding: 2rem 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="titulo-principal">Bernardo Pedroso de Oliveira</h1>
+    <p>Estudante de Análise e Desenvolvimento de Sistemas | Foco em Desenvolvimento Front-end</p>
+  </header>
+
+  <section>
+    <h2>Sobre Mim</h2>
+    <p>Estudante de ADS na Unisinos, com foco no aprimoramento contínuo em tecnologias front-end. Tenho experiência com Java, JavaScript, HTML e CSS, e busco oportunidades para aplicar meus conhecimentos em projetos que unam eficiência, usabilidade e qualidade no desenvolvimento de software.</p>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>🗺️ Mapa de Shopping (Java)</h3>
+        <p>Aplicação que simula um mapa interativo de um shopping, permitindo visualizar lojas e rotas internas. Projeto desenvolvido em Java, com foco em estruturas de dados e interface simples.</p>
+      </div>
+      <div class="card">
+        <h3>🌤️ Previsão do Tempo (Weather Forecast)</h3>
+        <p>Site que consome uma API de clima e exibe as condições meteorológicas de qualquer cidade. Desenvolvido com HTML, CSS e JavaScript, explorando integração com APIs.</p>
+      </div>
+      <div class="card">
+        <h3>🔐 Gerador de Senhas</h3>
+        <p>Ferramenta desenvolvida em JavaScript para gerar senhas seguras e personalizadas. Permite escolher o tamanho e os tipos de caracteres usados na senha.</p>
+      </div>
+      <div class="card">
+        <h3>📋 Formulário Interativo</h3>
+        <p>Formulário criado com HTML, CSS e JavaScript, validando entradas de dados e exibindo mensagens personalizadas. </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contato</h2>
+    <p>📧 <a href="mailto:bepoliveira@gmail.com">bepoliveira@gmail.com</a></p>
+    <p>
+      🔗 <a href="https://github.com/bepoliveira" target="_blank">GitHub</a> |
+      <a href="https://linkedin.com/in/bernardo-pedroso-de-oliveira" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Bernardo Pedroso de Oliveira — Desenvolvido com 💙 e curiosidade.</p>
+  </footer>
+</body>
+</html>
